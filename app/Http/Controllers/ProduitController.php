@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Produit;
 
+
 class ProduitController extends Controller
 {
     public function index()
@@ -12,4 +13,5 @@ class ProduitController extends Controller
 
         return view('produits.index', ['produits' => $produits]);
     }
+    
 }
